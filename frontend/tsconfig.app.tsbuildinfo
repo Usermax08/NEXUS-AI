@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/api/client.ts","./src/components/copilotpanel.tsx","./src/components/createincidentmodal.tsx","./src/components/incidentdetailpanel.tsx","./src/components/integrationspanel.tsx","./src/components/memoryconsole.tsx","./src/components/statusbadges.tsx","./src/components/telemetrypanel.tsx","./src/types/nexus.ts"],"version":"5.8.3"}
